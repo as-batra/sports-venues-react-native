@@ -1,0 +1,42 @@
+export const venues = [
+  {
+    id: 1,
+    name: "Elite Turf Arena",
+    sport: "Football",
+    rating: 4.5,
+    location: "Delhi",
+    price: 1200,
+  },
+  {
+    id: 2,
+    name: "Smash Badminton Club",
+    sport: "Badminton",
+    rating: 4.2,
+    location: "Noida",
+    price: 500,
+  },
+  {
+    id: 3,
+    name: "Ace Tennis Court",
+    sport: "Tennis",
+    rating: 4.7,
+    location: "Mumbai",
+    price: 900,
+  },
+  {
+    id: 4,
+    name: "Kick Off Ground",
+    sport: "Football",
+    rating: 4.0,
+    location: "Bangalore",
+    price: 800,
+  },
+  {
+    id: 5,
+    name: "Shuttle Masters",
+    sport: "Badminton",
+    rating: 4.8,
+    location: "Hyderabad",
+    price: 450,
+  },
+];
